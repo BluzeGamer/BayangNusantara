@@ -1,0 +1,593 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bayang Nusantara — Saring Bayang, Jaga Terang</title>
+  <meta name="description" content="Website statis interaktif tentang etika data, anti-hoaks, dan revitalisasi nilai Pancasila melalui filosofi wayang kulit Bali. Mainkan Kelir Fakta, cek privasi, unduh poster Panca Kelir.">
+  <meta name="theme-color" content="#073B66">
+  <meta property="og:title" content="Bayang Nusantara — Saring Bayang, Jaga Terang">
+  <meta property="og:description" content="Di layarmu, kamu adalah dalang. Nyalakan blencong, saring bayang, jaga terang.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/poster/og-utama.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="1500">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="assets/poster/og-utama.jpg">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="preload" href="assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#kelir">Lewati ke konten</a>
+
+  <!-- ============ Pembuka Kayonan ============ -->
+  <div id="kayonan" aria-label="Pembuka pertunjukan" role="dialog" aria-modal="true">
+    <div class="kayonan-stage">
+      <div class="kayonan-halo" aria-hidden="true"></div>
+      <img class="kayonan-sway" src="assets/img/kayonan.svg" alt="Siluet kayonan atau gunungan wayang kulit Bali berwarna emas" width="300" height="390">
+      <p class="tagline">Bayang Nusantara</p>
+      <h1>Saring Bayang, Jaga Terang</h1>
+      <p class="hint">Pertunjukan akan dimulai…</p>
+      <div class="kayonan-actions">
+        <button class="btn btn-gold" id="startShow" type="button">Nyalakan Blencong</button>
+        <button class="kayonan-skip" id="skipShow" type="button">Lewati pembuka</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ Taskbar ============ -->
+  <header class="taskbar">
+    <div class="taskbar-inner">
+      <a class="brand" href="index.html" aria-label="Bayang Nusantara — beranda">
+        <img src="assets/img/logo.svg" alt="" width="46" height="46">
+        <span>
+          <span class="brand-name">BAYANG NUSANTARA</span>
+          <span class="brand-tag">Saring Bayang, Jaga Terang</span>
+        </span>
+      </a>
+      <nav class="nav" id="mainNav" aria-label="Navigasi utama">
+        <a href="#lakon">Lakon</a>
+        <a href="#panca-kelir">Panca Kelir</a>
+        <a href="#kelir-fakta">Kelir Fakta</a>
+        <a href="#blencong-cek">Blencong Cek</a>
+        <a href="#unduh">Poster</a>
+        <a href="#janji">Janji Dalang</a>
+        <a class="nav-page" href="tentang.html">Tentang</a>
+        <a class="nav-page" href="pustaka.html">Pustaka</a>
+      </nav>
+      <div class="taskbar-actions">
+        <button class="icon-btn" id="motionToggle" type="button" aria-pressed="false" aria-label="Kurangi animasi" title="Kurangi animasi">◐</button>
+        <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mainNav" aria-label="Buka menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ 1. Hero ============ -->
+    <section class="hero" id="kelir" aria-labelledby="heroTitle">
+      <div class="hero-art" aria-hidden="true"></div>
+      <div class="hero-reveal" aria-hidden="true"></div>
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="hero-frame" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <span class="hero-kicker">Lakon Hari Ini · Etika Informasi × Pancasila</span>
+        <h1 id="heroTitle">Di Layarmu, Kamu Adalah <span class="gold-text">Dalang.</span></h1>
+        <p class="hero-sub">Setiap yang kamu bagikan akan menjadi bayang yang ditonton banyak orang. Nyalakan blencong literasi, saring bayang hoaks, dan jaga terang kebenaran.</p>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="#lakon">Mulai Lakon</a>
+          <a class="btn" href="#unduh">Unduh Poster</a>
+        </div>
+        <p class="hero-hint"><span class="blencong-icon" aria-hidden="true"></span> Gerakkan kursor atau jarimu seperti blencong untuk menerangi kelir.</p>
+      </div>
+    </section>
+
+    <!-- ============ 2. Lakon Hari Ini ============ -->
+    <section class="block" id="lakon" aria-labelledby="lakonTitle">
+      <div class="container">
+        <div class="window">
+          <div class="win-bar"><span class="win-dots" aria-hidden="true"><i></i><i></i><i></i></span><strong>lakon_hari_ini.dat</strong><span class="win-sub">Data aktual 2025–2026</span></div>
+          <div class="pad">
+            <div class="section-head reveal">
+              <span class="eyebrow">Bagian 2 · Lakon Hari Ini</span>
+              <h2 id="lakonTitle">Wayang kiwa sedang ramai di kelir kita.</h2>
+              <p>Empat angka ini menunjukkan mengapa literasi digital bukan sekadar keterampilan, melainkan laku etis. Ketuk “Lihat sumber” untuk membaca data aslinya.</p>
+            </div>
+            <div class="stat-grid">
+              <article class="stat-card reveal">
+                <div class="stat-num"><span class="count" data-target="16999" data-decimals="0">0</span></div>
+                <p class="stat-label">Hoaks teridentifikasi Komdigi sejak Agustus 2018 hingga 29 Juli 2026.</p>
+                <a class="source-link" href="https://www.kompas.com/cekfakta/read/2026/07/31/084800682/komdigi-temukan-16.999-hoaks-sejak-2018-hingga-29-juli-2026-isu" target="_blank" rel="noopener">Lihat sumber · Kompas Cek Fakta ↗</a>
+              </article>
+              <article class="stat-card reveal">
+                <div class="stat-num"><span class="count" data-target="550" data-decimals="0">0</span><span class="unit">%</span></div>
+                <p class="stat-label">Kenaikan konten deepfake di Indonesia menurut catatan Komdigi.</p>
+                <a class="source-link" href="https://portal.komdigi.go.id/kanal-publik/berita-kini/9608" target="_blank" rel="noopener">Lihat sumber · Portal Komdigi ↗</a>
+              </article>
+              <article class="stat-card reveal">
+                <div class="stat-num"><span class="count" data-target="128" data-decimals="0">0</span><span class="unit"> juta</span></div>
+                <p class="stat-label">Data registrasi kartu SIM yang diduga bocor, memuat NIK dan nomor telepon (September 2025).</p>
+                <a class="source-link" href="https://selular.id/2025/10/katanya-sudah-ditangkap-bjorka-bocorkan-128-juta-data-sim-card-indonesia/" target="_blank" rel="noopener">Lihat sumber · Selular.id ↗</a>
+              </article>
+              <article class="stat-card reveal">
+                <div class="stat-num"><span class="count" data-target="49.28" data-decimals="2">0</span></div>
+                <p class="stat-label">Skor pilar literasi digital IMDI 2025, turun dari 58,25 pada tahun sebelumnya.</p>
+                <a class="source-link" href="https://www.komdigi.go.id/berita/siaran-pers/detail/imdi-2025-naik-ke-4453-indonesia-makin-cakap-digital" target="_blank" rel="noopener">Lihat sumber · Komdigi ↗</a>
+              </article>
+            </div>
+            <div class="punakawan reveal">
+              <div class="punakawan-face" aria-hidden="true">🎭</div>
+              <p><strong>Tualen:</strong> “Wah, banyak sekali wayang kiwa di kelir kita! Ayo nyalakan blencong sebelum jempol ini membagikan bayang gelap.”</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 3. Panca Kelir ============ -->
+    <section class="block" id="panca-kelir" aria-labelledby="pancaTitle">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Bagian 3 · Panca Kelir</span>
+          <h2 id="pancaTitle">Lima sila, lima tokoh, lima sikap digital.</h2>
+          <p>Setiap sila Pancasila diterjemahkan ke satu watak wayang dan satu kebiasaan bermedia yang konkret. Ketuk kartu untuk membaliknya.</p>
+        </div>
+
+        <div class="sila-grid">
+          <article class="flip-card reveal">
+            <div class="flip-inner">
+              <button class="flip-face flip-front" type="button" aria-expanded="false" aria-label="Sila 1: Ketuhanan Yang Maha Esa. Ketuk untuk membaca detail." style="--sila-a:#e0a72b;--sila-b:#6b3f05">
+                <span class="sila-num" aria-hidden="true">1</span>
+                <span class="card-art" style="background-image:url('assets/poster/bg-sila1.jpg')" aria-hidden="true"></span>
+                <span class="front-info">
+                  <span class="sila-badge">Sila 1</span>
+                  <span class="sila-title">Ketuhanan Yang Maha Esa</span>
+                  <span class="tokoh">Yudistira · Kejujuran</span>
+                  <span class="flip-hint">↻ Ketuk untuk membaca</span>
+                </span>
+              </button>
+              <div class="flip-face flip-back">
+                <span class="sila-line">Sila 1 · Ketuhanan Yang Maha Esa</span>
+                <h3>Yudistira — jujur di layar, jujur di hati</h3>
+                <p class="issue"><b>Isu digital</b>Hoaks keagamaan dan penipuan berkedok amal atau bantuan.</p>
+                <p class="sikap"><b>Sikap konkret</b>“Jujur di Layar, Jujur di Hati.” Tidak membuat dan tidak meneruskan informasi yang belum pasti kebenarannya.</p>
+                <button class="btn btn-ghost btn-sm" type="button" data-poster="sila1">Unduh poster sila ini</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="flip-card reveal">
+            <div class="flip-inner">
+              <button class="flip-face flip-front" type="button" aria-expanded="false" aria-label="Sila 2: Kemanusiaan yang Adil dan Beradab. Ketuk untuk membaca detail." style="--sila-a:#1689d8;--sila-b:#063454">
+                <span class="sila-num" aria-hidden="true">2</span>
+                <span class="card-art" style="background-image:url('assets/poster/bg-sila2.jpg')" aria-hidden="true"></span>
+                <span class="front-info">
+                  <span class="sila-badge">Sila 2</span>
+                  <span class="sila-title">Kemanusiaan yang Adil dan Beradab</span>
+                  <span class="tokoh">Bima · Pelindung</span>
+                  <span class="flip-hint">↻ Ketuk untuk membaca</span>
+                </span>
+              </button>
+              <div class="flip-face flip-back">
+                <span class="sila-line">Sila 2 · Kemanusiaan yang Adil dan Beradab</span>
+                <h3>Bima — lindungi data, lindungi manusia</h3>
+                <p class="issue"><b>Isu digital</b>Doxing, penyebaran data pribadi orang lain, dan deepfake yang merusak martabat.</p>
+                <p class="sikap"><b>Sikap konkret</b>“Lindungi Data, Lindungi Manusia.” Tidak menyebarkan data, foto, atau video orang lain tanpa izin.</p>
+                <button class="btn btn-ghost btn-sm" type="button" data-poster="sila2">Unduh poster sila ini</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="flip-card reveal">
+            <div class="flip-inner">
+              <button class="flip-face flip-front" type="button" aria-expanded="false" aria-label="Sila 3: Persatuan Indonesia. Ketuk untuk membaca detail." style="--sila-a:#2b9b52;--sila-b:#0a4527">
+                <span class="sila-num" aria-hidden="true">3</span>
+                <span class="card-art" style="background-image:url('assets/poster/bg-sila3.jpg')" aria-hidden="true"></span>
+                <span class="front-info">
+                  <span class="sila-badge">Sila 3</span>
+                  <span class="sila-title">Persatuan Indonesia</span>
+                  <span class="tokoh">Kayonan · Kesatuan</span>
+                  <span class="flip-hint">↻ Ketuk untuk membaca</span>
+                </span>
+              </button>
+              <div class="flip-face flip-back">
+                <span class="sila-line">Sila 3 · Persatuan Indonesia</span>
+                <h3>Kayonan — satu kelir, banyak warna</h3>
+                <p class="issue"><b>Isu digital</b>Hoaks pemicu konflik antarwilayah dan SARA, seperti hoaks yang memicu kerusuhan di Papua pada 2026.</p>
+                <p class="sikap"><b>Sikap konkret</b>“Satu Kelir, Banyak Warna.” Menolak konten provokasi dan melaporkan hoaks pemecah belah.</p>
+                <button class="btn btn-ghost btn-sm" type="button" data-poster="sila3">Unduh poster sila ini</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="flip-card reveal">
+            <div class="flip-inner">
+              <button class="flip-face flip-front" type="button" aria-expanded="false" aria-label="Sila 4: Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan. Ketuk untuk membaca detail." style="--sila-a:#1e78b4;--sila-b:#052c47">
+                <span class="sila-num" aria-hidden="true">4</span>
+                <span class="card-art" style="background-image:url('assets/poster/bg-sila4.jpg')" aria-hidden="true"></span>
+                <span class="front-info">
+                  <span class="sila-badge">Sila 4</span>
+                  <span class="sila-title">Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan</span>
+                  <span class="tokoh">Kresna · Kebijaksanaan</span>
+                  <span class="flip-hint">↻ Ketuk untuk membaca</span>
+                </span>
+              </button>
+              <div class="flip-face flip-back">
+                <span class="sila-line">Sila 4 · Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan</span>
+                <h3>Kresna — timbang sebelum tayang</h3>
+                <p class="issue"><b>Isu digital</b>Manipulasi opini lewat deepfake, bot, dan video lama yang diberi konteks baru.</p>
+                <p class="sikap"><b>Sikap konkret</b>“Timbang Sebelum Tayang.” Berpikir kritis, cek konteks, dan berdiskusi sehat sebelum menyimpulkan.</p>
+                <button class="btn btn-ghost btn-sm" type="button" data-poster="sila4">Unduh poster sila ini</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="flip-card reveal">
+            <div class="flip-inner">
+              <button class="flip-face flip-front" type="button" aria-expanded="false" aria-label="Sila 5: Keadilan Sosial bagi Seluruh Rakyat Indonesia. Ketuk untuk membaca detail." style="--sila-a:#7fbf4b;--sila-b:#29521c">
+                <span class="sila-num" aria-hidden="true">5</span>
+                <span class="card-art" style="background-image:url('assets/poster/bg-sila5.jpg')" aria-hidden="true"></span>
+                <span class="front-info">
+                  <span class="sila-badge">Sila 5</span>
+                  <span class="sila-title">Keadilan Sosial bagi Seluruh Rakyat Indonesia</span>
+                  <span class="tokoh">Tualen &amp; Merdah · Suara Rakyat</span>
+                  <span class="flip-hint">↻ Ketuk untuk membaca</span>
+                </span>
+              </button>
+              <div class="flip-face flip-back">
+                <span class="sila-line">Sila 5 · Keadilan Sosial bagi Seluruh Rakyat Indonesia</span>
+                <h3>Tualen &amp; Merdah — terang untuk semua</h3>
+                <p class="issue"><b>Isu digital</b>Penipuan tautan bansos/PKH yang menyasar warga rentan dan kesenjangan literasi digital.</p>
+                <p class="sikap"><b>Sikap konkret</b>“Terang untuk Semua.” Membantu keluarga dan tetangga mengenali penipuan, serta berbagi pengetahuan literasi digital.</p>
+                <button class="btn btn-ghost btn-sm" type="button" data-poster="sila5">Unduh poster sila ini</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 4. Kelir Fakta ============ -->
+    <section class="block" id="kelir-fakta" aria-labelledby="gameTitle">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Bagian 4 · Permainan</span>
+          <h2 id="gameTitle">Kelir Fakta: wayang tengen atau wayang kiwa?</h2>
+          <p>Sepuluh kartu berita. Tentukan mana fakta, mana hoaks. Di ponsel, geser kartu ke kanan untuk Fakta dan ke kiri untuk Hoaks.</p>
+        </div>
+        <div class="window">
+          <div class="win-bar"><span class="win-dots" aria-hidden="true"><i></i><i></i><i></i></span><strong>kelir_fakta.exe</strong><span class="win-sub">10 kartu · tanpa data dikirim</span></div>
+          <div class="pad">
+            <div class="game-stage">
+              <div class="game-main">
+                <div class="game-topline">
+                  <span id="gameScore">Skor 0</span>
+                  <div class="progress" aria-hidden="true"><span id="gameProgress"></span></div>
+                  <span id="gameCount">Kartu 1/10</span>
+                </div>
+                <div class="news-card" id="gameCard" aria-live="polite">
+                  <p id="gameCardText">Memuat kartu…</p>
+                </div>
+                <div class="game-choices" id="gameChoices">
+                  <button class="btn btn-tengen" type="button" data-answer="fakta">Wayang Tengen <small>Fakta</small></button>
+                  <button class="btn btn-kiwa" type="button" data-answer="hoaks">Wayang Kiwa <small>Hoaks</small></button>
+                </div>
+                <p class="game-feedback" id="gameFeedback" role="status">Pilih jawabanmu — tidak ada data yang dikirim ke mana pun.</p>
+              </div>
+              <aside class="game-explanation" id="gameExplanation" aria-live="polite">
+                <h3>Bagaimana cara bermain?</h3>
+                <p>Setiap kartu memuat klaim yang pernah beredar. Pilih <b>Fakta</b> jika klaim benar dan dapat dilacak sumbernya, atau <b>Hoaks</b> jika klaim menyesatkan, konteksnya keliru, atau merupakan penipuan.</p>
+                <p class="small">Sumber kartu: klarifikasi Komdigi, Mafindo, dan kanal cek fakta resmi. Contoh disajikan tanpa wajah korban maupun data pribadi.</p>
+              </aside>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 5. Blencong Cek ============ -->
+    <section class="block" id="blencong-cek" aria-labelledby="blencongTitle">
+      <div class="container">
+        <div class="window">
+          <div class="win-bar"><span class="win-dots" aria-hidden="true"><i></i><i></i><i></i></span><strong>blencong_cek.tool</strong><span class="win-sub">Verifikasi lima langkah</span></div>
+          <div class="pad">
+            <div class="section-head reveal">
+              <span class="eyebrow">Bagian 5 · Alat Bantu</span>
+              <h2 id="blencongTitle">Nyalakan blencong: lima langkah sebelum membagikan.</h2>
+              <p>Centang setiap langkah yang sudah kamu lakukan untuk informasi yang sedang kamu curigai. Bila kelimanya menyala, informasi itu layak ditimbang — bukan otomatis benar.</p>
+            </div>
+            <div class="blencong-layout">
+              <div class="lamp-visual" id="lampVisual">
+                <div class="lamp-glow" aria-hidden="true"></div>
+                <svg class="lamp-svg" viewBox="0 0 320 260" role="img" aria-label="Blencong dengan lima sumbu yang menyala sesuai langkah verifikasi">
+                  <defs>
+                    <linearGradient id="brass" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0" stop-color="#FFEBAA"/><stop offset=".45" stop-color="#E3A62F"/><stop offset="1" stop-color="#8A5A0C"/>
+                    </linearGradient>
+                    <linearGradient id="flameGrad" x1="0" y1="1" x2="0" y2="0">
+                      <stop offset="0" stop-color="#FF8A00"/><stop offset=".5" stop-color="#FFC247"/><stop offset="1" stop-color="#FFF4C9"/>
+                    </linearGradient>
+                    <radialGradient id="lampLight" cx=".5" cy=".5" r=".5">
+                      <stop offset="0" stop-color="#FFE9A6" stop-opacity=".95"/><stop offset="1" stop-color="#FFE9A6" stop-opacity="0"/>
+                    </radialGradient>
+                  </defs>
+                  <circle cx="160" cy="120" r="110" fill="url(#lampLight)" opacity=".35"/>
+                  <path d="M160 8 V46" stroke="url(#brass)" stroke-width="5" stroke-linecap="round"/>
+                  <path d="M160 46 c-14 0 -24 10 -24 24 v6 h48 v-6 c0 -14 -10 -24 -24 -24z" fill="url(#brass)"/>
+                  <g stroke="url(#brass)" stroke-width="4" stroke-linecap="round">
+                    <path d="M96 156 L96 104"/><path d="M128 156 L128 92"/><path d="M160 156 L160 86"/><path d="M192 156 L192 92"/><path d="M224 156 L224 104"/>
+                  </g>
+                  <g>
+                    <path class="flame" id="flame1" d="M96 100 c-9 -12 0 -20 0 -30 c9 10 16 20 0 30z" fill="url(#flameGrad)"/>
+                    <path class="flame" id="flame2" d="M128 88 c-9 -12 0 -20 0 -30 c9 10 16 20 0 30z" fill="url(#flameGrad)"/>
+                    <path class="flame" id="flame3" d="M160 82 c-10 -14 0 -22 0 -34 c10 12 17 22 0 34z" fill="url(#flameGrad)"/>
+                    <path class="flame" id="flame4" d="M192 88 c-9 -12 0 -20 0 -30 c9 10 16 20 0 30z" fill="url(#flameGrad)"/>
+                    <path class="flame" id="flame5" d="M224 100 c-9 -12 0 -20 0 -30 c9 10 16 20 0 30z" fill="url(#flameGrad)"/>
+                  </g>
+                  <path d="M60 160 c0 -14 45 -24 100 -24 s100 10 100 24 c0 20 -40 40 -100 40 s-100 -20 -100 -40z" fill="url(#brass)"/>
+                  <path d="M74 178 c20 14 50 22 86 22 s66 -8 86 -22" fill="none" stroke="#7c4f06" stroke-opacity=".55" stroke-width="3"/>
+                  <ellipse cx="160" cy="204" rx="92" ry="14" fill="#5c3a04" opacity=".35"/>
+                  <path d="M118 224 h84 l-10 16 h-64 z" fill="url(#brass)"/>
+                </svg>
+                <p class="mask-caption" id="lampCaption">Blencong menyala 0/5</p>
+              </div>
+              <div>
+                <div class="step-list" id="stepList">
+                  <label class="step"><input type="checkbox" data-step="1"><span><b>Siapa sumbernya?</b> Telusuri siapa yang pertama kali menyampaikan, bukan hanya akun yang membagikan ulang.</span></label>
+                  <label class="step"><input type="checkbox" data-step="2"><span><b>Kapan dan di mana kejadiannya?</b> Cocokkan tanggal, lokasi, dan konteks peristiwa.</span></label>
+                  <label class="step"><input type="checkbox" data-step="3"><span><b>Apakah judulnya memancing emosi?</b> Waspadai kata “sebarkan sebelum dihapus” atau “mengejutkan”.</span></label>
+                  <label class="step"><input type="checkbox" data-step="4"><span><b>Apakah media kredibel lain memberitakan?</b> Cek silang ke kanal cek fakta resmi dan media arus utama.</span></label>
+                  <label class="step"><input type="checkbox" data-step="5"><span><b>Apakah gambar/video sudah dicek balik?</b> Coba pencarian gambar terbalik dan perhatikan tanda manipulasi.</span></label>
+                </div>
+                <p class="blencong-message" id="blencongMessage" role="status">Blencong belum menyala penuh. Periksa satu per satu — jangan buru-buru membagikan.</p>
+                <div class="tool-links">
+                  <a class="btn btn-ghost btn-sm" href="https://www.google.com/search?q=cek+fakta+indonesia" target="_blank" rel="noopener">Cari kanal cek fakta</a>
+                  <a class="btn btn-ghost btn-sm" href="https://images.google.com/" target="_blank" rel="noopener">Pencarian gambar terbalik</a>
+                  <a class="btn btn-ghost btn-sm" href="pustaka.html">Pustaka Kelir</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 6. Bayang Deepfake ============ -->
+    <section class="block" id="bayang-deepfake" aria-labelledby="deepfakeTitle">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Bagian 6 · Bayang Deepfake</span>
+          <h2 id="deepfakeTitle">Bayang bisa dibuat menyerupai siapa saja.</h2>
+          <p>Geser pembanding untuk melihat perbedaan wajah asli dan hasil manipulasi. Wajah pada contoh ini adalah fiksi yang dibuat khusus — bukan tokoh nyata.</p>
+        </div>
+        <div class="window">
+          <div class="win-bar"><span class="win-dots" aria-hidden="true"><i></i><i></i><i></i></span><strong>bayang_deepfake.view</strong><span class="win-sub">Ilustrasi edukasi</span></div>
+          <div class="pad">
+            <div class="compare-wrap">
+              <div class="compare" id="compare">
+                <img src="assets/img/bayang-asli.jpg" alt="Potret fiktif perempuan berbatik sebagai contoh gambar asli" width="1024" height="1280">
+                <img class="compare-top" id="compareTop" src="assets/img/bayang-palsu.jpg" alt="Potret yang sama dengan manipulasi deepfake: rahang buram, tepi wajah tidak natural" width="1024" height="1280">
+                <span class="compare-tag tag-left">ASLI</span>
+                <span class="compare-tag tag-right">MANIPULASI</span>
+                <span class="compare-line" id="compareLine" aria-hidden="true"></span>
+                <span class="compare-handle" aria-hidden="true">↔</span>
+                <button class="hotspot" type="button" style="left:43%;top:33%" data-find="Mata" data-text="Pantulan cahaya di kedua mata sering tidak konsisten pada deepfake. Perhatikan juga kedipan yang terlalu jarang atau tidak wajar.">1</button>
+                <button class="hotspot" type="button" style="left:53%;top:50%" data-find="Bibir" data-text="Gerak bibir yang tidak sinkron dengan suara adalah tanda paling umum. Pada gambar diam, cek tepi mulut yang tampak meleleh atau buram.">2</button>
+                <button class="hotspot" type="button" style="left:40%;top:61%" data-find="Rahang" data-text="Garis rahang yang asimetris, lembut, atau menghilang ke leher adalah jejak umum penggabungan wajah.">3</button>
+                <button class="hotspot" type="button" style="left:65%;top:42%" data-find="Rambut &amp; telinga" data-text="Rambut yang melebur ke kulit dan bentuk telinga yang tidak wajar sering luput dari perhatian. AI kerap kesulitan pada detail tepi.">4</button>
+                <button class="hotspot" type="button" style="left:56%;top:74%" data-find="Pencahayaan" data-text="Arah cahaya pada wajah, leher, dan latar harus saling konsisten. Satu sisi yang terlalu terang atau warna kulit yang berbeda adalah tanda manipulasi.">5</button>
+                <input class="compare-range" id="compareRange" type="range" min="0" max="100" value="50" aria-label="Geser pembanding gambar asli dan manipulasi">
+              </div>
+              <div class="hotspot-info">
+                <h3 id="hotspotTitle">Ketuk titik pada gambar</h3>
+                <p id="hotspotText">Lima titik kuning menandai tanda-tanda yang perlu dicurigai. Coba geser dulu pembandingnya, lalu periksa satu per satu.</p>
+                <div class="hotspot-list" aria-label="Daftar tanda deepfake">
+                  <button class="hotspot-chip" type="button" data-find="Mata" data-text="Pantulan cahaya di kedua mata sering tidak konsisten pada deepfake. Perhatikan juga kedipan yang terlalu jarang atau tidak wajar.">Mata</button>
+                  <button class="hotspot-chip" type="button" data-find="Bibir" data-text="Gerak bibir yang tidak sinkron dengan suara adalah tanda paling umum. Pada gambar diam, cek tepi mulut yang tampak meleleh atau buram.">Bibir</button>
+                  <button class="hotspot-chip" type="button" data-find="Rahang" data-text="Garis rahang yang asimetris, lembut, atau menghilang ke leher adalah jejak umum penggabungan wajah.">Rahang</button>
+                  <button class="hotspot-chip" type="button" data-find="Rambut &amp; telinga" data-text="Rambut yang melebur ke kulit dan bentuk telinga yang tidak wajar sering luput dari perhatian. AI kerap kesulitan pada detail tepi.">Rambut &amp; telinga</button>
+                  <button class="hotspot-chip" type="button" data-find="Pencahayaan" data-text="Arah cahaya pada wajah, leher, dan latar harus saling konsisten. Satu sisi yang terlalu terang atau warna kulit yang berbeda adalah tanda manipulasi.">Pencahayaan</button>
+                </div>
+                <p class="hotspot-note">Pesan penting: <strong>jangan percaya hanya karena wajahnya terlihat nyata.</strong> Cek sumber, minta konteks, dan gunakan kanal verifikasi.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 7. Topeng Data ============ -->
+    <section class="block" id="topeng-data" aria-labelledby="topengTitle">
+      <div class="container">
+        <div class="window">
+          <div class="win-bar"><span class="win-dots" aria-hidden="true"><i></i><i></i><i></i></span><strong>topeng_data.quiz</strong><span class="win-sub">Skor diproses di peramban</span></div>
+          <div class="pad">
+            <div class="section-head reveal">
+              <span class="eyebrow">Bagian 7 · Topeng Data</span>
+              <h2 id="topengTitle">Seberapa utuh topeng privasimu?</h2>
+              <p>Delapan kebiasaan sederhana menentukan seberapa terlindungi data pribadimu. Topeng makin utuh jika jawabanmu makin aman.</p>
+            </div>
+            <div class="topeng-layout">
+              <div class="mask-widget">
+                <svg class="mask-svg" viewBox="0 0 200 260" role="img" aria-label="Topeng Bali yang terisi sesuai skor privasi">
+                  <defs>
+                    <linearGradient id="maskStone" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0" stop-color="#DCEBF3"/><stop offset="1" stop-color="#9DB9C9"/>
+                    </linearGradient>
+                    <linearGradient id="maskGold" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0" stop-color="#FFF0BE"/><stop offset=".55" stop-color="#FFC247"/><stop offset="1" stop-color="#C98A17"/>
+                    </linearGradient>
+                    <clipPath id="faceClip">
+                      <path d="M100 14 C132 14 152 36 152 64 L152 96 C152 126 142 154 128 176 C119 190 110 202 100 212 C90 202 81 190 72 176 C58 154 48 126 48 96 L48 64 C48 36 68 14 100 14 Z"/>
+                    </clipPath>
+                  </defs>
+                  <path d="M100 14 C132 14 152 36 152 64 L152 96 C152 126 142 154 128 176 C119 190 110 202 100 212 C90 202 81 190 72 176 C58 154 48 126 48 96 L48 64 C48 36 68 14 100 14 Z" fill="url(#maskStone)" stroke="#5b7b8e" stroke-width="2"/>
+                  <g clip-path="url(#faceClip)">
+                    <g class="mask-fill" id="maskFill">
+                      <rect x="0" y="0" width="200" height="260" fill="url(#maskGold)"/>
+                    </g>
+                  </g>
+                  <g fill="#123A52">
+                    <path d="M64 96 c8 -10 22 -12 30 -4 c-10 10 -22 12 -30 4z"/>
+                    <path d="M136 96 c-8 -10 -22 -12 -30 -4 c10 10 22 12 30 4z"/>
+                    <ellipse cx="80" cy="100" rx="5" ry="6" fill="#F5FBFF"/>
+                    <ellipse cx="120" cy="100" rx="5" ry="6" fill="#F5FBFF"/>
+                    <path d="M100 108 c-3 12 -3 22 0 32 c4 -4 6 -10 6 -16 c0 -6 -2 -12 -6 -16z"/>
+                    <path d="M74 150 c10 8 18 12 26 14 c-8 6 -18 6 -26 -2z"/>
+                    <path d="M126 150 c-10 8 -18 12 -26 14 c8 6 18 6 26 -2z"/>
+                    <path d="M100 168 c-10 6 -20 8 -30 6 c8 10 20 12 30 6 c10 6 22 4 30 -6 c-10 2 -20 0 -30 -6z"/>
+                  </g>
+                  <g fill="#8A5A0C" opacity=".85">
+                    <path d="M100 14 l-8 -10 h16 z"/>
+                    <circle cx="60" cy="48" r="4"/><circle cx="140" cy="48" r="4"/>
+                    <path d="M70 44 c8 -8 20 -10 30 -8 c-10 4 -18 8 -22 14z"/>
+                    <path d="M130 44 c-8 -8 -20 -10 -30 -8 c10 4 18 8 22 14z"/>
+                  </g>
+                </svg>
+                <p class="mask-score"><span id="maskScore">0</span><span class="small">/8</span></p>
+                <p class="mask-caption" id="maskCaption">Topeng Rapuh</p>
+              </div>
+              <div>
+                <div class="quiz-grid" id="quizGrid">
+                  <div class="q"><p>Apakah kamu pernah memberikan kode OTP kepada orang lain?</p><div class="q-choices"><button type="button" aria-pressed="false" data-q="1" data-safe="tidak">Ya</button><button type="button" aria-pressed="false" data-q="1" data-safe="tidak">Tidak</button></div></div>
+                  <div class="q"><p>Apakah akun pentingmu (email, e-wallet, media sosial) memakai verifikasi dua langkah?</p><div class="q-choices"><button type="button" aria-pressed="false" data-q="2" data-safe="ya">Ya</button><button type="button" aria-pressed="false" data-q="2" data-safe="ya">Tidak</button></div></div>
+                  <div class="q"><p>Apakah kamu pernah membagikan NIK atau foto KTP di grup chat?</p><div class="q-choices"><button type="button" aria-pressed="false" data-q="3" data-safe="tidak">Ya</button><button type="button" aria-pressed="false" data-q="3" data-safe="tidak">Tidak</button></div></div>
+                  <div class="q"><p>Apakah kamu memakai kata sandi yang sama untuk banyak akun?</p><div class="q-choices"><button type="button" aria-pressed="false" data-q="4" data-safe="tidak">Ya</button><button type="button" aria-pressed="false" data-q="4" data-safe="tidak">Tidak</button></div></div>
+                  <div class="q"><p>Apakah kamu mengecek sumber sebelum meneruskan pesan berantai?</p><div class="q-choices"><button type="button" aria-pressed="false" data-q="5" data-safe="ya">Ya</button><button type="button" aria-pressed="false" data-q="5" data-safe="ya">Tidak</button></div></div>
+                  <div class="q"><p>Apakah kamu pernah mengisi data pribadi pada tautan bantuan/PKH yang tidak jelas?</p><div class="q-choices"><button type="button" aria-pressed="false" data-q="6" data-safe="tidak">Ya</button><button type="button" aria-pressed="false" data-q="6" data-safe="tidak">Tidak</button></div></div>
+                  <div class="q"><p>Apakah kamu memeriksa izin aplikasi sebelum memasangnya?</p><div class="q-choices"><button type="button" aria-pressed="false" data-q="7" data-safe="ya">Ya</button><button type="button" aria-pressed="false" data-q="7" data-safe="ya">Tidak</button></div></div>
+                  <div class="q"><p>Apakah kamu pernah menyebarkan foto atau video orang lain tanpa izin?</p><div class="q-choices"><button type="button" aria-pressed="false" data-q="8" data-safe="tidak">Ya</button><button type="button" aria-pressed="false" data-q="8" data-safe="tidak">Tidak</button></div></div>
+                </div>
+                <p class="privacy-note"><span aria-hidden="true">🔒</span><span><b>Jawabanmu tidak dikirim ke mana pun.</b> Skor hanya dihitung di perangkatmu dan hilang saat halaman ditutup. Tidak ada cookie pelacak.</span></p>
+                <p class="small" id="maskAdvice" aria-live="polite">Jawab pertanyaan di atas untuk melihat saran.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 8. Galeri Poster ============ -->
+    <section class="block" id="unduh" aria-labelledby="posterTitle">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Bagian 8 · Galeri &amp; Unduh</span>
+          <h2 id="posterTitle">Seri poster Panca Kelir.</h2>
+          <p>Satu poster utama dan lima poster sila. Unduh dalam ukuran cetak A3, unggahan Instagram, atau PDF. Setiap poster memuat fakta bersumber dan tagar #SaringBayangJagaTerang.</p>
+        </div>
+        <div class="poster-grid" id="posterGrid">
+          <noscript><p>Aktifkan JavaScript untuk melihat dan mengunduh poster.</p></noscript>
+        </div>
+        <div class="zip-row">
+          <div>
+            <strong>Ingin semuanya sekaligus?</strong>
+            <p class="small" style="margin:0">Paket berisi enam poster Instagram (1080 × 1350 px) dan catatan lisensi.</p>
+          </div>
+          <button class="btn btn-gold" id="zipButton" type="button">Unduh Semua (ZIP)</button>
+        </div>
+        <p class="poster-note">Setelah mengunduh: tempel di mading, bagikan di story, dan tandai kami. Ilustrasi poster dibuat dengan bantuan AI generatif dan diungkapkan di halaman Tentang. Teks poster disusun oleh tim.</p>
+      </div>
+    </section>
+
+    <!-- ============ 9. Janji Dalang Digital ============ -->
+    <section class="block" id="janji" aria-labelledby="janjiTitle">
+      <div class="container">
+        <div class="window">
+          <div class="win-bar"><span class="win-dots" aria-hidden="true"><i></i><i></i><i></i></span><strong>janji_dalang.card</strong><span class="win-sub">Kartu dibuat di peramban</span></div>
+          <div class="pad">
+            <div class="section-head reveal">
+              <span class="eyebrow">Bagian 9 · Ikrar</span>
+              <h2 id="janjiTitle">Janji Dalang Digital.</h2>
+              <p>Centang kelima ikrar, tulis nama panggilan (opsional), lalu unduh kartu ikrarmu. Namamu tidak disimpan di server mana pun.</p>
+            </div>
+            <div class="pledge-layout">
+              <div>
+                <div class="pledge-list" id="pledgeList">
+                  <label class="pledge-item"><input type="checkbox" data-pledge="1"><span>Aku jujur di layar: tidak membuat dan tidak meneruskan informasi yang belum pasti. <small>Sila 1</small></span></label>
+                  <label class="pledge-item"><input type="checkbox" data-pledge="2"><span>Aku melindungi data dan martabat orang lain seperti melindungi milikku sendiri. <small>Sila 2</small></span></label>
+                  <label class="pledge-item"><input type="checkbox" data-pledge="3"><span>Aku menolak hoaks pemecah belah dan memilih merawat persatuan. <small>Sila 3</small></span></label>
+                  <label class="pledge-item"><input type="checkbox" data-pledge="4"><span>Aku menimbang sebelum menayangkan: cek sumber, konteks, dan keaslian. <small>Sila 4</small></span></label>
+                  <label class="pledge-item"><input type="checkbox" data-pledge="5"><span>Aku berbagi terang: membantu keluarga dan sesama mengenali penipuan digital. <small>Sila 5</small></span></label>
+                </div>
+                <div class="name-field">
+                  <label for="pledgeName">Nama panggilan (opsional, tidak disimpan)</label>
+                  <input id="pledgeName" type="text" maxlength="24" autocomplete="off" placeholder="Contoh: Dalang Muda">
+                </div>
+                <div class="pledge-actions">
+                  <button class="btn btn-gold" id="downloadPledge" type="button">Unduh Kartu Ikrar (PNG)</button>
+                  <button class="btn btn-ghost" id="sharePledge" type="button">Bagikan</button>
+                </div>
+                <p class="small" id="pledgeStatus" aria-live="polite">Kartu diperbarui otomatis saat kamu mencentang ikrar dan menulis nama.</p>
+              </div>
+              <div class="pledge-preview">
+                <canvas id="pledgeCanvas" width="540" height="675" aria-label="Pratinjau kartu Janji Dalang Digital"></canvas>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 10. Penutup ============ -->
+    <section class="closing" id="tancep-kayon" aria-labelledby="closingTitle">
+      <div class="container" style="padding-block: 4rem 3.6rem;">
+        <div class="closing-grid">
+          <img class="closing-kayonan" src="assets/img/kayonan.svg" alt="Kayonan ditancep sebagai tanda pertunjukan selesai" width="220" height="286">
+          <div>
+            <span class="eyebrow" style="color:#ffd77a">Bagian 10 · Tancep Kayon</span>
+            <h2 id="closingTitle">Pertunjukan selesai. Blencong tetap menyala.</h2>
+            <p>Bawa satu kebiasaan baru dari kelir ini: berhenti sejenak, cek sumber, lalu putuskan. Bagikan poster dan kartu ikrarmu agar terangnya makin luas.</p>
+            <p class="credits">Kredit tim: I Gusti Ngurah Bagus Dana Yocira · I Dewa Gede Swastika · Fachry Yusuf Hilal · Kevin Yuriptho Tamelan · Aditya Rasya Maulana — Program Studi Sistem Informasi, ITB STIKOM Bali. <a href="tentang.html" style="color:#9fd6ef">Tentang proyek</a> · <a href="pustaka.html" style="color:#9fd6ef">Pustaka Kelir</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img src="assets/img/logo.svg" alt="" width="40" height="40">
+          <strong style="color:#eaf8ff;letter-spacing:.06em">BAYANG NUSANTARA</strong>
+        </div>
+        <p>Saring Bayang, Jaga Terang. Website statis interaktif tentang etika informasi, anti-hoaks, dan nilai Pancasila melalui filosofi wayang kulit Bali.</p>
+        <p class="small" style="color:#7fa9bd">Tugas 2 — Proyek Integrasi Nilai Pancasila, Etika Pengelolaan Informasi, dan Seni-Budaya Lokal dalam Karya Digital.</p>
+      </div>
+      <div>
+        <h3>Jelajahi</h3>
+        <ul>
+          <li><a href="#lakon">Lakon Hari Ini</a></li>
+          <li><a href="#panca-kelir">Panca Kelir</a></li>
+          <li><a href="#kelir-fakta">Kelir Fakta</a></li>
+          <li><a href="#unduh">Galeri Poster</a></li>
+          <li><a href="#janji">Janji Dalang</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Informasi</h3>
+        <ul>
+          <li><a href="tentang.html">Tentang Proyek</a></li>
+          <li><a href="pustaka.html">Pustaka Kelir</a></li>
+          <li><a href="tentang.html#etika">Etika &amp; Privasi</a></li>
+          <li><a href="tentang.html#ai">Pengungkapan AI</a></li>
+          <li><a href="https://ich.unesco.org/en/RL/wayang-puppet-theatre-00063" target="_blank" rel="noopener">Wayang di UNESCO ↗</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="year">2026</span> Tim Bayang Nusantara · ITB STIKOM Bali</span>
+      <span>Tanpa cookie · Tanpa pelacak · Semua interaksi diproses di peramban</span>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/posters.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/pledge.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="Logo Bayang Nusantara: gunungan dan kaca pembesar">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#61D7E8"/>
+      <stop offset=".45" stop-color="#1689D8"/>
+      <stop offset="1" stop-color="#073B66"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2=".6" y2="1">
+      <stop offset="0" stop-color="#FFF0C4"/>
+      <stop offset=".5" stop-color="#FFC247"/>
+      <stop offset="1" stop-color="#C98A17"/>
+    </linearGradient>
+    <radialGradient id="shine" cx=".3" cy=".22" r=".7">
+      <stop offset="0" stop-color="#fff" stop-opacity=".85"/>
+      <stop offset=".45" stop-color="#fff" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="48" cy="48" r="45" fill="url(#bg)" stroke="#EAF9FF" stroke-opacity=".65" stroke-width="2"/>
+  <circle cx="48" cy="48" r="40" fill="none" stroke="url(#gold)" stroke-width="1.6" stroke-opacity=".9"/>
+  <circle cx="48" cy="48" r="45" fill="url(#shine)"/>
+  <g transform="translate(48 46) scale(.56) translate(-100 -130)">
+    <path d="M100 8 C112 42 138 62 155 87 C172 112 178 139 170 166 C162 193 138 218 100 247 C62 218 38 193 30 166 C22 139 28 112 45 87 C62 62 88 42 100 8 Z" fill="url(#gold)"/>
+    <path d="M100 40 C99 62 95 74 88 88 C96 92 100 100 100 112 C100 140 97 168 95 192 L105 192 C103 168 100 140 100 112 C100 100 104 92 112 88 C105 74 101 62 100 40 Z" fill="#0B3A5A" fill-opacity=".8"/>
+  </g>
+  <circle cx="60" cy="55" r="12.5" fill="#EAF9FF" fill-opacity=".16" stroke="#EAF9FF" stroke-width="3"/>
+  <line x1="69" y1="65" x2="78" y2="75" stroke="#EAF9FF" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="60" cy="55" r="12.5" fill="url(#shine)"/>
+</svg>

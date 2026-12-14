@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 260" role="img" aria-label="Siluet kayonan atau gunungan wayang kulit Bali">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#FFF0C4"/>
+      <stop offset="0.35" stop-color="#FFC247"/>
+      <stop offset="0.72" stop-color="#E39B1B"/>
+      <stop offset="1" stop-color="#9C6512"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFE9A8" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#C58A1B" stop-opacity=".25"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <g filter="url(#glow)">
+    <path d="M100 4 C113 40 141 61 159 87 C177 113 183 141 175 169 C167 197 141 223 100 254 C59 223 33 197 25 169 C17 141 23 113 41 87 C59 61 87 40 100 4 Z" fill="url(#gold)" stroke="#FFE9A8" stroke-opacity=".55" stroke-width="1.4"/>
+    <g fill="#123A52" fill-opacity=".82">
+      <path d="M97 26 C96 50 92 64 84 80 C92 82 97 90 98 102 C99 122 96 148 94 176 C94 188 96 198 100 208 C104 198 106 188 106 176 C104 148 101 122 102 102 C103 90 108 82 116 80 C108 64 104 50 103 26 C101 24 99 24 97 26 Z"/>
+      <path d="M100 214 L88 228 L94 228 L100 220 L106 228 L112 228 Z"/>
+      <path d="M56 150 C46 134 46 112 58 94 C62 104 62 116 60 128 C66 132 70 140 70 150 Z"/>
+      <path d="M144 150 C154 134 154 112 142 94 C138 104 138 116 140 128 C134 132 130 140 130 150 Z"/>
+      <path d="M64 78 C58 70 58 60 66 52 C68 58 68 64 66 70 Z"/>
+      <path d="M136 78 C142 70 142 60 134 52 C132 58 132 64 134 70 Z"/>
+      <circle cx="100" cy="34" r="4"/>
+      <circle cx="78" cy="104" r="3.2"/>
+      <circle cx="122" cy="104" r="3.2"/>
+      <circle cx="70" cy="166" r="3"/>
+      <circle cx="130" cy="166" r="3"/>
+      <circle cx="86" cy="196" r="2.4"/>
+      <circle cx="114" cy="196" r="2.4"/>
+      <path d="M46 176 C58 182 70 184 82 184 L82 190 C68 190 55 186 44 180 Z"/>
+      <path d="M154 176 C142 182 130 184 118 184 L118 190 C132 190 145 186 156 180 Z"/>
+      <rect x="88" y="236" width="24" height="4" rx="2"/>
+      <rect x="80" y="242" width="40" height="4" rx="2"/>
+    </g>
+    <g fill="none" stroke="#FFE9A8" stroke-opacity=".65" stroke-width="1.6" stroke-linecap="round">
+      <path d="M78 120 C64 108 62 88 74 72"/>
+      <path d="M122 120 C136 108 138 88 126 72"/>
+      <path d="M84 148 C70 142 62 128 64 114"/>
+      <path d="M116 148 C130 142 138 128 136 114"/>
+      <path d="M90 166 C84 158 82 148 84 138"/>
+      <path d="M110 166 C116 158 118 148 116 138"/>
+    </g>
+    <path d="M100 4 C113 40 141 61 159 87 C177 113 183 141 175 169 C167 197 141 223 100 254 C59 223 33 197 25 169 C17 141 23 113 41 87 C59 61 87 40 100 4 Z" fill="none" stroke="url(#rim)" stroke-width="2.2"/>
+  </g>
+</svg>
