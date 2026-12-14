@@ -237,7 +237,9 @@
   }
 
   function blobFor(c, w, h) {
-    drawCard(c, w, h);
+    const g = c.getContext("2d");
+    g.clearRect(0, 0, w, h);
+    drawCard(g, w, h);
     return new Promise((resolve, reject) => {
       c.toBlob((b) => (b ? resolve(b) : reject(new Error("Gagal membuat kartu"))), "image/png");
     });
